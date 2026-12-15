@@ -22,10 +22,14 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - `public/assets/` : 스프라이트·사운드. Phaser에서 `assets/...` URL 경로로 로드합니다 (import하지 않음).
 
 ## 규칙
+
 - 테스트 파일은 대상 옆에 `*.test.ts`로 둡니다. Vitest 환경은 `node`.
 - 사용자는 단계별로 직접 작업 중입니다. 요청 없이 파일을 생성하거나 수정하지 말고 방법을 안내합니다.
-- Project Moon 2차 창작 가이드라인은 `@CLAUDE.local.md`, 혹은 `https://x.com/ProjMoonStudio/status/1629085293428215808` 랑크를 참고합니다.
+- Project Moon 2차 창작 가이드라인은 @CLAUDE.local.md를 참고합니다.
+    * 공식 이미지·로고·사운드를 에셋으로 사용하지 않습니다 (자체 제작 또는 라이선스 확인된 무료 에셋만)
+    * 게임 내에 비공식 팬 게임임을 표기합니다.
+    * 광고·결제 등 수익화 기능을 넣지 않습니다.
 
 ## 환경
 
-- Windows, 프로젝트 경로에 한글 포함 (`D:\23프로젝트\project-23`). 셸 명령에서는 경로를 따옴표로 감싼다.
+- Windows, 프로젝트 경로에 한글 포함 (`D:\23프로젝트\project-23`). 셸 명령에서는 경로를 따옴표로 감쌉니다.
